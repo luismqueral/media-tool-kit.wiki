@@ -18,3 +18,6 @@
 ## Next Steps
 - **Make list of the exact scripts need to be built / architected.**
 The scripts should include thorough documentation on expected functionality. Once all of the scripts are designed, they should be handed off all at once so the developer can identify any efficiencies.
+
+- **Explore Docker and Containment Systems**
+This will help inform you of ways to make MTK more flexible, if necessary.
