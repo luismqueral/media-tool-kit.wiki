@@ -19,11 +19,11 @@
 - **Make list of the exact scripts need to be built / architected.**
 The scripts should include thorough documentation on expected functionality. Once all of the scripts are designed, they should be handed off all at once so the developer can identify any efficiencies.
 
--**Design the handoff process** - How exactly will this be built and how will you break down the sprints.
+- **Design the handoff process** - How exactly will this be built and how will you break down the sprints.
 
--**Gather estimates** - Gather estimates from Elon or any other developers that might be involved in building MTK
+- **Gather estimates** - Gather estimates from Elon or any other developers that might be involved in building MTK
 
--**Prepare to replace all bots and projects with the MTK style workflow** - Come up with a plan on doing just that.
+- **Prepare to replace all bots and projects with the MTK style workflow** - Come up with a plan on doing just that.
 
 - **Explore Docker and Containment Systems**
 This will help inform you of ways to make MTK more flexible, if necessary.
