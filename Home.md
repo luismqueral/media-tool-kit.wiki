@@ -14,3 +14,7 @@
 - Success of Install Script on various OS's (Priority is: Mac, Ubuntu, Windows)
 - Success of general MTK workflow. This consists of copying controller templates from plugins and placing them into the control script.
 - Success of Variables within arguments in the control script.
+
+## Next Steps
+- **Make list of the exact scripts need to be built / architected.**
+The scripts should include thorough documentation on expected functionality. Once all of the scripts are designed, they should be handed off all at once so the developer can identify any efficiencies.
