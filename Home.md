@@ -29,5 +29,5 @@ The scripts should include thorough documentation on expected functionality. Onc
 - **Explore Docker and Containment Systems**
 This will help inform you of ways to make MTK more flexible, if necessary.
 
-- **Install Git Repo on Server*
+- **Install Git Repo on Server**
 `ssh -p 4444 richard@104.236.88.180`
